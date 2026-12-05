@@ -25,7 +25,7 @@ jobs:
         with:
           enable-cache: false
 
-          version: "0.11.29"
+          version: "0.11.33"
 
 
       - name: Install Python
